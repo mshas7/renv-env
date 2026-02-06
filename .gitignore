@@ -1,0 +1,9 @@
+# renv
+renv/library/
+
+# RStudio
+.Rproj.user/
+
+# OS
+.DS_Store
+Thumbs.db
